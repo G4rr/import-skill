@@ -1,4 +1,4 @@
-# skill-import-tool
+# import-skill-tool
 
 Install AI agent skills (SKILL.md) into Claude Code, GitHub Copilot, or OpenAI Codex from a local path or git URL.
 
